@@ -134,3 +134,13 @@ docker start mcpsi-dev          # start
 docker exec -it mcpsi-dev bash  # launch the terminal
 docker stop mcpsi-dev           # stop
 ```
+
+## Citing
+```text
+@article{yang2025maliciously,
+  title={Maliciously Secure Circuit Private Set Intersection via SPDZ-Compatible Oblivious PRF},
+  author={Yang, Yaxi and Liang, Xiaojian and Song, Xiangfu and Dong, Ye and Huang, Linting and Ren, Hongyu and Dong, Changyu and Zhou, Jianying},
+  journal={Proceedings on Privacy Enhancing Technologies},
+  year={2025}
+}
+```
